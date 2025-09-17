@@ -1,0 +1,57 @@
+/* All common CSS Start ---->>>>. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: 0;
+  font-family: "Lato", sans-serif;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+a
+ {
+  text-decoration: none;
+  display: inline-block;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+/* All common CSS END ==============================> */
+.sliderone{
+  background: url(../images/bg1.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.slidertwo{
+  background: url(../images/bg2.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.sliderthree{
+  background: url(../images/bg3.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.slick-dots {
+  display: none !important;
+}
+
+
+.overly{
+  padding: 200px;
+  background: rgba(20, 20, 20, 0.616);
+}
