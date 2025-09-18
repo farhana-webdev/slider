@@ -46,12 +46,37 @@ p {
   background-size: cover;
   background-repeat: no-repeat;
 }
-.slick-dots {
-  display: none !important;
-}
+
 
 
 .overly{
   padding: 200px;
   background: rgba(20, 20, 20, 0.616);
 }
+  .sliders ul{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+bottom: 10px;
+  }
+  .slick-dots li button{
+    display: none;
+
+  }
+  .slick-dots li{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: brown;
+
+  }
+  .sliders{
+    position: relative;
+  }
+  .slick-dots .slick-active{
+border: 1px solid white;
+  }
+  
